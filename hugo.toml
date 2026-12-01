@@ -1,0 +1,5 @@
+baseURL = "https://example.invalid/"
+languageCode = "en-us"
+title = "Preview Test Site"
+[pagination]
+  pagerSize = 5

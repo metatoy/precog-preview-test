@@ -1,0 +1,7 @@
+body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;color:#1d1c19;background:#fffefb}
+.site-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;padding-bottom:8px}
+.site-header nav a{margin-left:12px}
+.post-list{list-style:none;padding:0}
+.card{border:1px solid #ddd;border-radius:6px;padding:10px 12px;margin:8px 0}
+.lead{font-size:1.1rem}
+.site-footer{margin-top:32px;color:#666;font-size:.9rem}

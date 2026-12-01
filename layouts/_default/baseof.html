@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+<header class="site-header"><a href="{{ "/" | relURL }}">{{ site.Title }}</a>
+<nav><a href="{{ "/posts/" | relURL }}">Posts</a> <a href="{{ "/about/" | relURL }}">About</a></nav></header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer class="site-footer">A small test site.</footer>
+</body>
+</html>

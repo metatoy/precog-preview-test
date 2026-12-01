@@ -1,0 +1,13 @@
+{
+  "primary": [
+    { "label": "Shop", "href": "/shop/" },
+    { "label": "New washes", "href": "/shop/page/2/" },
+    { "label": "Lookbook", "href": "/lookbook/" },
+    { "label": "About", "href": "/about/" }
+  ],
+  "footer": [
+    { "heading": "Shop", "links": [{ "label": "All denim", "href": "/shop/" }, { "label": "More styles", "href": "/shop/page/2/" }, { "label": "Last styles", "href": "/shop/page/3/" }] },
+    { "heading": "Read", "links": [{ "label": "Lookbook", "href": "/lookbook/" }, { "label": "Denim care", "href": "/lookbook/denim-care-basics/" }] },
+    { "heading": "About", "links": [{ "label": "About Jane", "href": "/about/" }, { "label": "Home", "href": "/" }] }
+  ]
+}

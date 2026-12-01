@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "eyebrow": "New wash just landed",
+    "headline": "Denim that gets better with you.",
+    "subhead": "Raw indigo, honest stitching, fits built for how you actually move. Find your pair — then wear it into the ground.",
+    "primaryCta": "Shop the new wash",
+    "secondaryCta": "Find your fit"
+  },
+  "sections": {
+    "featuredTitle": "This week's rotation",
+    "newWashesTitle": "New washes",
+    "bestsellersTitle": "The ones people keep buying",
+    "aboutTeaserTitle": "Made by people who wear jeans every day",
+    "aboutTeaserBody": "We cut, wash, and finish every pair with a small crew who'd rather redo a hem than ship it wrong."
+  },
+  "shop": {
+    "title": "Shop all denim"
+  },
+  "product": {
+    "sizeLabel": "Size",
+    "sizeHelp": "Between sizes? Size down for a closer fit.",
+    "quantityLabel": "Quantity",
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "careBody": "Wash cold, inside out, with like colors. Hang or lay flat to dry — the dryer is where good denim goes to shrink.",
+    "tabs": {
+      "details": "Details",
+      "care": "Care",
+      "reviews": "Reviews"
+    }
+  },
+  "about": {
+    "title": "About Jane",
+    "body": "Jane started cutting her own jeans in the back room of a Minneapolis tailor shop because nothing off the rack fit the way she moved. Janes Jeans grew out of that stubbornness: a small denim house that still hand-checks every wash, still argues about a quarter-inch of rise, and still believes a good pair of jeans is a long-term relationship, not a purchase. Every fit on this site started as a fix for someone's actual complaint about actual jeans."
+  }
+}

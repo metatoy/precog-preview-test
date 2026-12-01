@@ -1,10 +1,12 @@
+import { copy } from '../../lib/data';
+
 export const metadata = { title: 'About' };
 
 export default function About() {
   return (
-    <>
-      <h1>About</h1>
-      <p>This is the about page of a small test site.</p>
-    </>
+    <article className="post-body">
+      <h1>{copy.about.title}</h1>
+      <p>{copy.about.body}</p>
+    </article>
   );
 }

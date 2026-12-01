@@ -1,5 +1,6 @@
-# precog-preview-test
+# precog-preview-test-next
 
-A tiny public Hugo site used by Metatoy to test pull-request checks. It has no real content.
+A tiny static Next.js site (`output: 'export'`) used for testing. Generic text only.
 
-Build with `hugo`; the output goes to `public/`.
+    pnpm install
+    pnpm build   # writes static HTML to out/

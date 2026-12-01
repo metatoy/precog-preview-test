@@ -1,0 +1,6 @@
+:root{--ink:#1d1d1f;--paper:#fafaf7;--link:#0b5cad;--rule:#d9d9d2}
+*{box-sizing:border-box}body{margin:0;font:18px/1.6 Georgia,serif;color:var(--ink);background:var(--paper)}
+header,main,footer{max-width:42rem;margin:0 auto;padding:1rem}
+nav a{margin-right:1rem}a{color:var(--link)}h1{line-height:1.2}
+ul.posts{list-style:none;padding:0}ul.posts li{padding:.5rem 0;border-bottom:1px solid var(--rule)}
+.pager{display:flex;gap:1rem;margin-top:1.5rem}footer{border-top:1px solid var(--rule);color:#555}

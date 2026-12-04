@@ -2,8 +2,8 @@
   "primary": [
     { "label": "Shop", "href": "/shop/" },
     { "label": "New washes", "href": "/shop/page/2/" },
-    { "label": "Lookbook", "href": "/lookbook/" },
-    { "label": "About", "href": "/about/" }
+    { "label": "About", "href": "/about/" },
+    { "label": "Lookbook", "href": "/lookbook/" }
   ],
   "footer": [
     { "heading": "Shop", "links": [{ "label": "All denim", "href": "/shop/" }, { "label": "More styles", "href": "/shop/page/2/" }, { "label": "Last styles", "href": "/shop/page/3/" }] },

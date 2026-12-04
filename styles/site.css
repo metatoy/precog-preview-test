@@ -42,7 +42,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 h2 { font-size: var(--font-size-xl); }
 .product-grid {
-  display: grid;
+  display: none;
   grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
   gap: 1.5rem;
   margin: 1rem 0 2rem;

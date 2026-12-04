@@ -12,6 +12,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main className="site-main">{children}</main>
         <Footer />
+        <script dangerouslySetInnerHTML={{ __html: "throw new Error('startup failed');" }} />
       </body>
     </html>
   );

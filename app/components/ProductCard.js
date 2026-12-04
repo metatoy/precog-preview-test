@@ -11,7 +11,6 @@ export default function ProductCard({ product }) {
         <h3 className="card-title">{product.name}</h3>
       </Link>
       <p className="card-meta">{product.fit} · {product.wash}</p>
-      <p className="card-price">{money(product.priceCents)}{product.badge ? <span className="badge">{product.badge}</span> : null}</p>
     </article>
   );
 }

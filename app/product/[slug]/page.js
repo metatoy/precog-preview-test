@@ -27,7 +27,6 @@ export default async function ProductPage({ params }) {
             {product.sizes.map((s) => <li key={s}>{s}</li>)}
           </ul>
           <p>{t.sizeHelp}</p>
-          <p><a className="btn btn-primary" href="/shop/">{t.addToCart}</a><a className="btn btn-secondary" href="/shop/">{t.buyNow}</a></p>
           <details open>
             <summary>{t.tabs.details}</summary>
             <p>{product.fit} fit. {product.wash} wash. Sizes {product.sizes[0]} to {product.sizes[product.sizes.length - 1]}.</p>

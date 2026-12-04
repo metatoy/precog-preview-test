@@ -16,7 +16,7 @@ export default function Footer() {
           </div>
         ))}
       </div>
-      <p className="legal">© 2026 Janes Jeans. A fictional store.</p>
+      <p className="legal">© 2027 Janes Jeans. A fictional store.</p>
     </footer>
   );
 }

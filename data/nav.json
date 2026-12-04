@@ -2,7 +2,7 @@
   "primary": [
     { "label": "Shop", "href": "/shop/" },
     { "label": "New washes", "href": "/shop/page/2/" },
-    { "label": "Lookbook", "href": "/lookbook/" },
+    { "label": "Lookbook", "href": "/lookbok/" },
     { "label": "About", "href": "/about/" }
   ],
   "footer": [

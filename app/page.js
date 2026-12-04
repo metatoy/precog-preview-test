@@ -7,7 +7,6 @@ export default function Home() {
   const fresh = allProducts.filter((p) => p.badge === 'new wash').slice(0, 4);
   return (
     <>
-      <Hero />
       <h2>{copy.sections.featuredTitle}</h2>
       <div className="product-grid">
         {featured.map((p) => <ProductCard key={p.slug} product={p} />)}

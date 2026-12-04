@@ -31,8 +31,8 @@ img { max-width: 100%; height: auto; display: block; }
 .hero p.sub { max-width: 40rem; margin: 0 0 1.5rem; }
 .btn { display: inline-block; padding: 0.65rem 1.25rem; border-radius: var(--button-radius); font-weight: 600; text-decoration: none; border: 1px solid transparent; margin-right: 0.5rem; }
 .btn-primary {
-  background: var(--button-primary-bg-default);
-  color: var(--button-primary-fg-default);
+  background: var(--color-denim-200);
+  color: var(--color-white);
   border-color: var(--button-primary-border-default);
 }
 .btn-secondary {

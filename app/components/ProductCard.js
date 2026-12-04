@@ -5,7 +5,7 @@ export default function ProductCard({ product }) {
   return (
     <article className="card">
       <Link href={`/product/${product.slug}/`} className="card-link">
-        <div className="card-media">
+        <div className="card-media" style={{ height: 0, overflow: 'hidden' }}>
           <img src={`/assets/products/${product.image}.svg`} alt={product.name} width="400" height="500" loading="lazy" />
         </div>
         <h3 className="card-title">{product.name}</h3>
